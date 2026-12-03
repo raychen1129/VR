@@ -24,8 +24,8 @@ var APP_DATA = {
       ],
       "faceSize": 1664,
       "initialViewParameters": {
-        "yaw": 0.10329499654659458,
-        "pitch": -0.07632783023566958,
+        "yaw": -0.13424264626699411,
+        "pitch": -0.0941376572906556,
         "fov": 1.2599180821480807
       },
       "linkHotspots": [
@@ -34,6 +34,12 @@ var APP_DATA = {
           "pitch": 0.018608846664713852,
           "rotation": 0,
           "target": "1-b1"
+        },
+		{
+          "yaw": -0.9609881987416653,
+          "pitch": -0.024495276836148605,
+          "rotation": 0,
+          "target": "2-b1"
         }
       ],
       "infoHotspots": [
@@ -349,7 +355,7 @@ var APP_DATA = {
   "name": "Project Title",
   "settings": {
     "mouseViewMode": "drag",
-    "autorotateEnabled": false,
+    "autorotateEnabled": true,
     "fullscreenButton": true,
     "viewControlButtons": true
   }
